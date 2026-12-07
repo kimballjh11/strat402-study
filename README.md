@@ -2,7 +2,7 @@
 
 A personal study site for BYU STRAT 401 (Foundations of Strategy), Fall 2026.
 
-The home page is the midterm framework walkthrough (`public/401/midterm-walkthrough.html`), covering Sessions 1–11 in study-guide order. The interactive session modules (`src/strat401/`) are still in the repo but are not linked from the site yet.
+The home page is the full-course framework walkthrough (`public/401/midterm-walkthrough.html`; the file keeps its original name), covering Sessions 1–27: §1–§9 in midterm study-guide order, then §10–§18 for the second half. The interactive session modules (`src/strat401/`) are still in the repo but are not linked from the site yet.
 
 Course materials are shared here only with classmates who already have access to them, with the professor's permission.
 

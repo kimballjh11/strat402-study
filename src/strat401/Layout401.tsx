@@ -10,7 +10,7 @@ export const NAV = [
   { to: '/settings', label: 'Settings & backup', icon: '⚙' },
 ]
 /** Static pages that live outside the 401 hash router (served from public/401/). */
-export const EXTRA = [{ href: './401/midterm-walkthrough.html', label: 'Midterm walkthrough', icon: '🧭' }]
+export const EXTRA = [{ href: './401/midterm-walkthrough.html', label: 'Course walkthrough', icon: '🧭' }]
 const THEME = 'strat401-theme'
 
 function useTheme() {

@@ -1,16 +1,14 @@
 {
-  "name": "strat402-study",
+  "name": "strat401-study",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -p tsconfig.json && vite build && vite build --mode single && node -e \"require('fs').renameSync('dist-single/index.html','dist-single/strat402.html')\"",
+    "build": "tsc -p tsconfig.json && vite build && vite build --mode single && node -e \"require('fs').renameSync('dist-single/index.html','dist-single/strat401.html')\"",
     "build:web": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
-    "e2e": "npm run build && playwright test",
-    "ingest": "python3 -I scripts/ingest.py && python3 -I scripts/contact.py && python3 -I scripts/parse_quizzes.py && python3 -I scripts/build_map.py && vitest run tests/unit/coverage.test.ts",
     "ingest:401": "python3 -I scripts/strat401/ingest.py && python3 -I scripts/strat401/build_map.py"
   },
   "dependencies": {
